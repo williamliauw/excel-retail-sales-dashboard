@@ -3,7 +3,7 @@
 
 [English](#english) | [Bahasa Indonesia](#bahasa-indonesia)
 
-![Retail Sales Dashboard](dashboard_preview.png)
+![Retail Sales Dashboard](dashboard-preview.png)
 
 ---
 
